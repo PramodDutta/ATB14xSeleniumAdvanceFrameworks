@@ -1,4 +1,4 @@
-package com.thetestingacademy.tests.vwo;
+package com.thetestingacademy.tests.vwo.pageObjects;
 
 import com.thetestingacademy.pages.POM.vwo.normal_POM.DashboardPage;
 import com.thetestingacademy.pages.POM.vwo.normal_POM.LoginPage;

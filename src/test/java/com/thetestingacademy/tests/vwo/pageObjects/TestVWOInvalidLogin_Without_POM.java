@@ -1,4 +1,4 @@
-package com.thetestingacademy.tests.vwo;
+package com.thetestingacademy.tests.vwo.pageObjects;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
