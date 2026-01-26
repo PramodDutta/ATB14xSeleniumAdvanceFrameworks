@@ -63,6 +63,9 @@ logs/
 test-output/
 surefire-reports/
 
+# Allure CLI (downloaded by maven plugin)
+.allure/
+
 # ============================================
 # Selenoid
 # ============================================
